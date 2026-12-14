@@ -5,9 +5,9 @@
         "color-space" : "srgb",
         "components" : {
           "alpha" : "1.000",
-          "blue" : "1.000",
-          "green" : "0.690",
-          "red" : "0.000"
+          "blue" : "0.859",
+          "green" : "0.808",
+          "red" : "0.702"
         }
       },
       "idiom" : "universal"
@@ -23,9 +23,9 @@
         "color-space" : "srgb",
         "components" : {
           "alpha" : "1.000",
-          "blue" : "1.000",
-          "green" : "0.729",
-          "red" : "0.390"
+          "blue" : "0.847",
+          "green" : "0.580",
+          "red" : "0.808"
         }
       },
       "idiom" : "universal"
@@ -38,8 +38,13 @@
         }
       ],
       "color" : {
-        "platform" : "ios",
-        "reference" : "systemBlueColor"
+        "color-space" : "srgb",
+        "components" : {
+          "alpha" : "1.000",
+          "blue" : "0.859",
+          "green" : "0.808",
+          "red" : "0.702"
+        }
       },
       "idiom" : "universal"
     },
@@ -55,8 +60,13 @@
         }
       ],
       "color" : {
-        "platform" : "ios",
-        "reference" : "systemBlueColor"
+        "color-space" : "srgb",
+        "components" : {
+          "alpha" : "1.000",
+          "blue" : "0.847",
+          "green" : "0.580",
+          "red" : "0.808"
+        }
       },
       "idiom" : "universal"
     }
